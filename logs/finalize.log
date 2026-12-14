@@ -1,0 +1,19 @@
+ok   01_feature_engineering
+ok   02_stage1_failure_classifier
+ok   03_stage2_peak_usage_regression
+ok   04_rightsizing_replay
+ok   05_scaling_tests
+total 33824
+drwxr-xr-x 2 root root    4096 Dec  6 21:27 .
+drwxr-xr-x 6 root root    4096 Dec  6 22:01 ..
+-rw-r--r-- 1 root root 7162155 Dec  6 22:05 01_feature_engineering.ipynb
+-rw-r--r-- 1 root root 8710351 Dec  6 22:05 02_stage1_failure_classifier.ipynb
+-rw-r--r-- 1 root root 5745403 Dec  6 22:05 03_stage2_peak_usage_regression.ipynb
+-rw-r--r-- 1 root root 5787062 Dec  6 22:05 04_rightsizing_replay.ipynb
+-rw-r--r-- 1 root root 7216143 Dec  6 22:05 05_scaling_tests.ipynb
+gs://bia678-alibaba-trace-2026/phase2/notebooks/01_feature_engineering.ipynb
+gs://bia678-alibaba-trace-2026/phase2/notebooks/02_stage1_failure_classifier.ipynb
+gs://bia678-alibaba-trace-2026/phase2/notebooks/03_stage2_peak_usage_regression.ipynb
+gs://bia678-alibaba-trace-2026/phase2/notebooks/04_rightsizing_replay.ipynb
+gs://bia678-alibaba-trace-2026/phase2/notebooks/05_scaling_tests.ipynb
+FINALIZED 22:05:36

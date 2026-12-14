@@ -1,0 +1,42 @@
+26/12/06 19:03:58 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 19:03:58 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 19:03:58 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 19:03:58 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 19:03:59 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/06 19:03:59 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/06 19:03:59 INFO MetricsSystemImpl: google-hadoop-file-system metrics system started
+26/12/06 19:03:59 INFO DataprocSparkPlugin: Registered 202 driver metrics
+26/12/06 19:03:59 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8032
+26/12/06 19:03:59 INFO AHSProxy: Connecting to Application History server at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:10200
+26/12/06 19:03:59 INFO Configuration: resource-types.xml not found
+26/12/06 19:03:59 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/06 19:04:00 INFO YarnClientImpl: Submitted application application_1796583157374_0003
+26/12/06 19:04:01 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8030
+26/12/06 19:04:02 INFO GhfsGlobalStorageStatistics: periodic connector metrics: {gcs_api_client_non_found_response_count=1, gcs_api_client_side_error_count=1, gcs_api_time=195, gcs_api_total_request_count=2, gcs_connector_time=297, gcs_list_file_request=1, gcs_list_file_request_duration=100, gcs_list_file_request_max=100, gcs_list_file_request_mean=100, gcs_list_file_request_min=100, gcs_metadata_request=1, gcs_metadata_request_duration=95, gcs_metadata_request_max=95, gcs_metadata_request_mean=95, gcs_metadata_request_min=95, gs_filesystem_create=3, gs_filesystem_initialize=2, op_get_file_status=1, op_get_file_status_duration=297, op_get_file_status_max=297, op_get_file_status_mean=297, op_get_file_status_min=297, uptimeSeconds=5} [CONTEXT ratelimit_period="5 MINUTES" ]
+26/12/06 19:04:02 INFO GoogleCloudStorageImpl: Ignoring exception of type GoogleJsonResponseException; verified object already exists with desired state.
+26/12/06 19:04:03 INFO GoogleHadoopOutputStream: hflush(): No-op due to rate limit (RateLimiter[stableRate=0.2qps]): readers will *not* yet see flushed data for gs://dataproc-temp-us-east4-231965772221-w2f0rugs/4e676ada-ece0-49b2-aed2-c4a9f16d325a/spark-job-history/application_1796583157374_0003.inprogress [CONTEXT ratelimit_period="1 MINUTES" ]
+26/12/06 19:04:07 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/06 19:04:08 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+26/12/06 19:04:08 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] load_cpu_max: 17.5s
+[time] fit_cpu_max_lin: 6.3s
+[time] eval_cpu_max_lin: 10.6s
+cpu_max lin {'n': 8496197, 'mae': 55.698272912596686, 'rmse': 105.66525088903823, 'r2': 0.12550313529194923, 'mae_request': 58.454479574802704} {'0.5': -19.94464940920031, '0.9': 54.32733230840867, '0.95': 109.94643807365512, '0.99': 606.8491172012459}
+[time] fit_cpu_max_gbt: 54.2s
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.spark.util.SizeEstimator$ (file:/usr/lib/spark/jars/spark-core_2.12-3.5.3.jar) to field java.nio.charset.Charset.name
+WARNING: Please consider reporting this to the maintainers of org.apache.spark.util.SizeEstimator$
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[time] eval_cpu_max_gbt: 22.4s
+cpu_max gbt {'n': 8496197, 'mae': 56.374106595281766, 'rmse': 105.73542040656278, 'r2': 0.12434128885061291, 'mae_request': 58.454479574802704} {'0.5': -11.086283300345826, '0.9': 59.161251709543805, '0.95': 113.12754205655573, '0.99': 502.5469642994466}
+26/12/06 19:06:08 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+26/12/06 19:06:08 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] load_mem_max: 20.9s
+[time] fit_mem_max_lin: 1.7s
+[time] eval_mem_max_lin: 9.6s
+mem_max lin {'n': 7656220, 'mae': 0.12567871106378767, 'rmse': 0.3008379431864019, 'r2': 0.11311588617556534, 'mae_request': 0.3000700789726488} {'0.5': -0.03573517970731306, '0.9': 0.18213342509934805, '0.95': 0.3716670978212685, '0.99': 0.9421077943121478}
+[time] fit_mem_max_gbt: 49.7s
+[time] eval_mem_max_gbt: 20.2s
+mem_max gbt {'n': 7656220, 'mae': 0.10788627670004654, 'rmse': 0.3004044327424974, 'r2': 0.1156700620666431, 'mae_request': 0.3000700789726488} {'0.5': -0.018359612502112203, '0.9': 0.12625562713797855, '0.95': 0.2531051847764956, '0.99': 0.7335457335643031}
+wrote /root/phase2/out_s2/stage2_metrics.json

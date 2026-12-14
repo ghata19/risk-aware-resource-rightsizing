@@ -1,0 +1,183 @@
+26/12/06 19:10:12 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 19:10:12 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 19:10:12 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 19:10:12 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 19:10:12 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/06 19:10:12 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/06 19:10:12 INFO MetricsSystemImpl: google-hadoop-file-system metrics system started
+26/12/06 19:10:12 INFO DataprocSparkPlugin: Registered 202 driver metrics
+26/12/06 19:10:12 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8032
+26/12/06 19:10:12 INFO AHSProxy: Connecting to Application History server at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:10200
+26/12/06 19:10:13 INFO Configuration: resource-types.xml not found
+26/12/06 19:10:13 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/06 19:10:13 INFO YarnClientImpl: Submitted application application_1796583157374_0005
+26/12/06 19:10:14 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8030
+26/12/06 19:10:16 INFO GhfsGlobalStorageStatistics: periodic connector metrics: {gcs_api_client_non_found_response_count=1, gcs_api_client_side_error_count=1, gcs_api_time=172, gcs_api_total_request_count=2, gcs_connector_time=257, gcs_list_file_request=1, gcs_list_file_request_duration=89, gcs_list_file_request_max=89, gcs_list_file_request_mean=89, gcs_list_file_request_min=89, gcs_metadata_request=1, gcs_metadata_request_duration=83, gcs_metadata_request_max=83, gcs_metadata_request_mean=83, gcs_metadata_request_min=83, gs_filesystem_create=3, gs_filesystem_initialize=2, op_get_file_status=1, op_get_file_status_duration=257, op_get_file_status_max=257, op_get_file_status_mean=257, op_get_file_status_min=257, uptimeSeconds=5} [CONTEXT ratelimit_period="5 MINUTES" ]
+26/12/06 19:10:16 INFO GoogleCloudStorageImpl: Ignoring exception of type GoogleJsonResponseException; verified object already exists with desired state.
+26/12/06 19:10:16 INFO GoogleHadoopOutputStream: hflush(): No-op due to rate limit (RateLimiter[stableRate=0.2qps]): readers will *not* yet see flushed data for gs://dataproc-temp-us-east4-231965772221-w2f0rugs/4e676ada-ece0-49b2-aed2-c4a9f16d325a/spark-job-history/application_1796583157374_0005.inprogress [CONTEXT ratelimit_period="1 MINUTES" ]
+26/12/06 19:10:21 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/06 19:11:48 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] load_and_sample: 290.1s
+{'sfx': 'full', 'train_max_day': 5, 'neg_rate': 0.005, 'data_frac': 1.0, 'train_rows_all': {0: 923098280, 1: 1857174}, 'train_rows_used': {'pos': 1857174, 'neg': 4611791}, 'models': {}}
+[time] fit_lr: 26.8s
+26/12/06 19:15:34 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] eval_lr: 958.7s
+lr {'test_rows': 414600056, 'test_pos': 394767, 'base_rate': 0.0009521634025056668, 'pr_auc': 0.03643799668004866, 'roc_auc': 0.6674931987232626}
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_466_15 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_466_1 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_466_13 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_995_15 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_995_13 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_995_1 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_995_5 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_992_13 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_992_5 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_948_15 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_5 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_1 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_992_1 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_466_5 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_948_1 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_992_15 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_948_13 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_948_5 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_970_13 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_13 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_970_15 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_15 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_970_1 !
+26/12/06 19:33:31 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_970_5 !
+26/12/06 19:33:32 WARN YarnAllocator: Container from a bad node: container_1796583157374_0005_01_000001 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:33:31.895]Container killed on request. Exit code is 143
+[2026-12-06 19:33:31.908]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:33:31.908]Killed by external signal
+.
+26/12/06 19:33:32 WARN YarnSchedulerBackend$YarnSchedulerEndpoint: Requesting driver to remove executor 1 for reason Container from a bad node: container_1796583157374_0005_01_000001 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:33:31.895]Container killed on request. Exit code is 143
+[2026-12-06 19:33:31.908]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:33:31.908]Killed by external signal
+.
+26/12/06 19:33:32 ERROR YarnScheduler: Lost executor 1 on bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal: Container from a bad node: container_1796583157374_0005_01_000001 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:33:31.895]Container killed on request. Exit code is 143
+[2026-12-06 19:33:31.908]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:33:31.908]Killed by external signal
+.
+26/12/06 19:33:32 WARN TaskSetManager: Lost task 15.0 in stage 627.0 (TID 8434) (bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal executor 1): ExecutorLostFailure (executor 1 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000001 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:33:31.895]Container killed on request. Exit code is 143
+[2026-12-06 19:33:31.908]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:33:31.908]Killed by external signal
+.
+26/12/06 19:33:32 WARN TaskSetManager: Lost task 13.0 in stage 627.0 (TID 8433) (bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal executor 1): ExecutorLostFailure (executor 1 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000001 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:33:31.895]Container killed on request. Exit code is 143
+[2026-12-06 19:33:31.908]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:33:31.908]Killed by external signal
+.
+[time] fit_gbt: 188.8s
+26/12/06 19:34:41 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_6 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1349_23 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_10 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1349_0 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_2 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_5 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_1 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1349_8 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_1349_3 !
+26/12/06 19:36:58 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_8 !
+26/12/06 19:36:59 WARN YarnAllocator: Container from a bad node: container_1796583157374_0005_01_000003 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:36:58.803]Container killed on request. Exit code is 143
+[2026-12-06 19:36:58.810]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:36:58.811]Killed by external signal
+.
+26/12/06 19:36:59 WARN YarnSchedulerBackend$YarnSchedulerEndpoint: Requesting driver to remove executor 3 for reason Container from a bad node: container_1796583157374_0005_01_000003 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:36:58.803]Container killed on request. Exit code is 143
+[2026-12-06 19:36:58.810]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:36:58.811]Killed by external signal
+.
+26/12/06 19:36:59 ERROR YarnScheduler: Lost executor 3 on bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal: Container from a bad node: container_1796583157374_0005_01_000003 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:36:58.803]Container killed on request. Exit code is 143
+[2026-12-06 19:36:58.810]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:36:58.811]Killed by external signal
+.
+26/12/06 19:36:59 WARN TaskSetManager: Lost task 28.0 in stage 854.0 (TID 10887) (bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal executor 3): ExecutorLostFailure (executor 3 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000003 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:36:58.803]Container killed on request. Exit code is 143
+[2026-12-06 19:36:58.810]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:36:58.811]Killed by external signal
+.
+26/12/06 19:36:59 WARN TaskSetManager: Lost task 13.0 in stage 854.0 (TID 10872) (bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal executor 3): ExecutorLostFailure (executor 3 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000003 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 143. Diagnostics: [2026-12-06 19:36:58.803]Container killed on request. Exit code is 143
+[2026-12-06 19:36:58.810]Container exited with a non-zero exit code 143. 
+[2026-12-06 19:36:58.811]Killed by external signal
+.
+[time] eval_gbt: 486.1s
+gbt {'test_rows': 414600056, 'test_pos': 394767, 'base_rate': 0.0009521634025056668, 'pr_auc': 0.1914663911049403, 'roc_auc': 0.7116318379612605}
+[time] fit_gbt_no_retry: 195.4s
+26/12/06 19:46:02 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] eval_gbt_no_retry: 410.0s
+gbt_no_retry {'test_rows': 414600056, 'test_pos': 394767, 'base_rate': 0.0009521634025056668, 'pr_auc': 0.15535017182828367, 'roc_auc': 0.775119327019826}
+26/12/06 19:54:28 WARN TaskSetManager: Stage 1589 contains a task of very large size (4233 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_14 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_5 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_12 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_13 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_15 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_6 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_4 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_0 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_7 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_1 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_9 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_11 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_2 !
+26/12/06 19:54:29 WARN BlockManagerMasterEndpoint: No more replicas available for rdd_20_3 !
+26/12/06 19:54:29 WARN YarnAllocator: Container from a bad node: container_1796583157374_0005_01_000004 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.512]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.517]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.518]Killed by external signal
+.
+26/12/06 19:54:29 WARN YarnSchedulerBackend$YarnSchedulerEndpoint: Requesting driver to remove executor 4 for reason Container from a bad node: container_1796583157374_0005_01_000004 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.512]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.517]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.518]Killed by external signal
+.
+26/12/06 19:54:29 WARN YarnAllocator: Container from a bad node: container_1796583157374_0005_01_000002 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.564]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.576]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.579]Killed by external signal
+.
+26/12/06 19:54:29 WARN YarnSchedulerBackend$YarnSchedulerEndpoint: Requesting driver to remove executor 2 for reason Container from a bad node: container_1796583157374_0005_01_000002 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.564]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.576]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.579]Killed by external signal
+.
+26/12/06 19:54:29 ERROR YarnScheduler: Lost executor 4 on bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal: Container from a bad node: container_1796583157374_0005_01_000004 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.512]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.517]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.518]Killed by external signal
+.
+26/12/06 19:54:29 WARN TaskSetManager: Lost task 7.0 in stage 1589.0 (TID 23362) (bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal executor 4): ExecutorLostFailure (executor 4 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000004 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.512]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.517]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.518]Killed by external signal
+.
+26/12/06 19:54:29 WARN TaskSetManager: Lost task 3.0 in stage 1589.0 (TID 23358) (bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal executor 4): ExecutorLostFailure (executor 4 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000004 on host: bia678-spark-w-1.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.512]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.517]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.518]Killed by external signal
+.
+26/12/06 19:54:29 ERROR YarnScheduler: Lost executor 2 on bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal: Container from a bad node: container_1796583157374_0005_01_000002 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.564]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.576]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.579]Killed by external signal
+.
+26/12/06 19:54:29 WARN TaskSetManager: Lost task 4.0 in stage 1589.0 (TID 23359) (bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal executor 2): ExecutorLostFailure (executor 2 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000002 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.564]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.576]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.579]Killed by external signal
+.
+26/12/06 19:54:29 WARN TaskSetManager: Lost task 0.0 in stage 1589.0 (TID 23355) (bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal executor 2): ExecutorLostFailure (executor 2 exited caused by one of the running tasks) Reason: Container from a bad node: container_1796583157374_0005_01_000002 on host: bia678-spark-w-0.us-east4-c.c.bia678-project-514300.internal. Exit status: 137. Diagnostics: [2026-12-06 19:54:29.564]Container killed on request. Exit code is 137
+[2026-12-06 19:54:29.576]Container exited with a non-zero exit code 137. 
+[2026-12-06 19:54:29.579]Killed by external signal
+.
+26/12/06 19:54:37 WARN TaskSetManager: Stage 1590 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:54:45 WARN TaskSetManager: Stage 1591 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:54:53 WARN TaskSetManager: Stage 1592 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:01 WARN TaskSetManager: Stage 1593 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:10 WARN TaskSetManager: Stage 1594 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:18 WARN TaskSetManager: Stage 1595 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:26 WARN TaskSetManager: Stage 1596 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:34 WARN TaskSetManager: Stage 1597 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:42 WARN TaskSetManager: Stage 1598 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:50 WARN TaskSetManager: Stage 1599 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:55:58 WARN TaskSetManager: Stage 1600 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:06 WARN TaskSetManager: Stage 1601 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:14 WARN TaskSetManager: Stage 1602 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:22 WARN TaskSetManager: Stage 1603 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:30 WARN TaskSetManager: Stage 1604 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:39 WARN TaskSetManager: Stage 1605 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:47 WARN TaskSetManager: Stage 1606 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:56:56 WARN TaskSetManager: Stage 1607 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+26/12/06 19:57:05 WARN TaskSetManager: Stage 1608 contains a task of very large size (8634 KiB). The maximum recommended task size is 1000 KiB.
+[time] feature_ranking: 259.2s
+wrote /root/phase2/out_full/stage1_metrics.json

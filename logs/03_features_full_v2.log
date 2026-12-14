@@ -1,0 +1,11 @@
+== features_full
+/usr/lib/google-cloud-sdk/platform/bq/third_party/requests/__init__.py:103: RequestsDependencyWarning: urllib3 (1.26.9) or chardet (None)/charset_normalizer (3.5.2) doesn't match a supported version!
+  warnings.warn("urllib3 ({}) or chardet ({})/charset_normalizer ({}) doesn't match a supported "
+Replaced bia678-project-514300.alibaba_trace.features_full
+
+== checks
+/usr/lib/google-cloud-sdk/platform/bq/third_party/requests/__init__.py:103: RequestsDependencyWarning: urllib3 (1.26.9) or chardet (None)/charset_normalizer (3.5.2) doesn't match a supported version!
+  warnings.warn("urllib3 ({}) or chardet ({})/charset_normalizer ({}) doesn't match a supported "
+n_rows,pos,pos_pct,no_task,no_plan,host_cov_pct,prior_fail_pos_pct,prior_fail_neg_pct,fail_pct_retry,fail_pct_root,fail_pct_1parent
+1339814239,2253143,0.1682,0,258729,93.67,35.35,4.51,52.72,0.086,0.444
+ALLDONE

@@ -1,0 +1,24 @@
+26/12/06 21:39:30 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 21:39:30 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 21:39:30 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 21:39:30 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 21:39:31 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/06 21:39:31 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/06 21:39:31 INFO MetricsSystemImpl: google-hadoop-file-system metrics system started
+26/12/06 21:39:31 INFO DataprocSparkPlugin: Registered 202 driver metrics
+26/12/06 21:39:31 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8032
+26/12/06 21:39:31 INFO AHSProxy: Connecting to Application History server at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:10200
+26/12/06 21:39:31 INFO Configuration: resource-types.xml not found
+26/12/06 21:39:31 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/06 21:39:32 INFO YarnClientImpl: Submitted application application_1796583157374_0011
+26/12/06 21:39:33 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8030
+26/12/06 21:39:34 INFO GhfsGlobalStorageStatistics: periodic connector metrics: {gcs_api_client_non_found_response_count=1, gcs_api_client_side_error_count=1, gcs_api_time=213, gcs_api_total_request_count=2, gcs_connector_time=281, gcs_list_file_request=1, gcs_list_file_request_duration=112, gcs_list_file_request_max=112, gcs_list_file_request_mean=112, gcs_list_file_request_min=112, gcs_metadata_request=1, gcs_metadata_request_duration=101, gcs_metadata_request_max=101, gcs_metadata_request_mean=101, gcs_metadata_request_min=101, gs_filesystem_create=3, gs_filesystem_initialize=2, op_get_file_status=1, op_get_file_status_duration=281, op_get_file_status_max=281, op_get_file_status_mean=281, op_get_file_status_min=281, uptimeSeconds=4} [CONTEXT ratelimit_period="5 MINUTES" ]
+26/12/06 21:39:34 INFO GoogleCloudStorageImpl: Ignoring exception of type GoogleJsonResponseException; verified object already exists with desired state.
+26/12/06 21:39:35 INFO GoogleHadoopOutputStream: hflush(): No-op due to rate limit (RateLimiter[stableRate=0.2qps]): readers will *not* yet see flushed data for gs://dataproc-temp-us-east4-231965772221-w2f0rugs/4e676ada-ece0-49b2-aed2-c4a9f16d325a/spark-job-history/application_1796583157374_0011.inprogress [CONTEXT ratelimit_period="1 MINUTES" ]
+26/12/06 21:39:41 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[time] scan_aggregate: 59.6s
+26/12/06 21:40:35 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] build_training_sample: 176.1s
+[time] fit_gbt_10_trees: 148.5s
+[time] score_test_days: 202.5s
+SCALING {"data_frac": 1.0, "files": 701, "rows": 1339555510, "failures": 2251941, "train_rows": 20313797, "test_rows": 414600056, "executors": 4, "executor_cores": 2, "timings_s": {"scan_aggregate": 59.6, "build_training_sample": 176.1, "fit_gbt_10_trees": 148.5, "score_test_days": 202.5}, "total_s": 586.7, "shuffle_read_gb": 1.446, "shuffle_write_gb": 1.446, "input_gb": 424.861, "peak_executor_heap_gb": 3.164, "peak_executor_offheap_gb": 0.203, "executors_seen": 4}

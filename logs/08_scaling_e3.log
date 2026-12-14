@@ -1,0 +1,92 @@
+26/12/06 22:01:37 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 22:01:37 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 22:01:37 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 22:01:37 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 22:01:37 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/06 22:01:37 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/06 22:01:37 INFO MetricsSystemImpl: google-hadoop-file-system metrics system started
+26/12/06 22:01:37 INFO DataprocSparkPlugin: Registered 202 driver metrics
+26/12/06 22:01:38 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8032
+26/12/06 22:01:38 INFO AHSProxy: Connecting to Application History server at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:10200
+26/12/06 22:01:38 INFO Configuration: resource-types.xml not found
+26/12/06 22:01:38 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/06 22:01:38 INFO YarnClientImpl: Submitted application application_1796583157374_0014
+26/12/06 22:01:39 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8030
+26/12/06 22:01:41 INFO GhfsGlobalStorageStatistics: periodic connector metrics: {gcs_api_client_non_found_response_count=1, gcs_api_client_side_error_count=1, gcs_api_time=193, gcs_api_total_request_count=2, gcs_connector_time=265, gcs_list_file_request=1, gcs_list_file_request_duration=101, gcs_list_file_request_max=101, gcs_list_file_request_mean=101, gcs_list_file_request_min=101, gcs_metadata_request=1, gcs_metadata_request_duration=92, gcs_metadata_request_max=92, gcs_metadata_request_mean=92, gcs_metadata_request_min=92, gs_filesystem_create=3, gs_filesystem_initialize=2, op_get_file_status=1, op_get_file_status_duration=265, op_get_file_status_max=265, op_get_file_status_mean=265, op_get_file_status_min=265, uptimeSeconds=4} [CONTEXT ratelimit_period="5 MINUTES" ]
+26/12/06 22:01:41 INFO GoogleCloudStorageImpl: Ignoring exception of type GoogleJsonResponseException; verified object already exists with desired state.
+26/12/06 22:01:41 INFO GoogleHadoopOutputStream: hflush(): No-op due to rate limit (RateLimiter[stableRate=0.2qps]): readers will *not* yet see flushed data for gs://dataproc-temp-us-east4-231965772221-w2f0rugs/4e676ada-ece0-49b2-aed2-c4a9f16d325a/spark-job-history/application_1796583157374_0014.inprogress [CONTEXT ratelimit_period="1 MINUTES" ]
+26/12/06 22:01:47 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[time] scan_aggregate: 27.7s
+26/12/06 22:02:10 WARN SimpleTableFunctionRegistry: The function read_files replaced a previously registered function.
+[time] build_training_sample: 63.9s
+26/12/06 22:03:57 WARN BlockManagerMaster: Failed to remove broadcast 130 with removeFromMaster = true - Block broadcast_130 does not exist
+org.apache.spark.SparkException: Block broadcast_130 does not exist
+	at org.apache.spark.errors.SparkCoreErrors$.blockDoesNotExistError(SparkCoreErrors.scala:318) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockInfoManager.blockInfo(BlockInfoManager.scala:269) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockInfoManager.removeBlock(BlockInfoManager.scala:547) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.removeBlockInternal(BlockManager.scala:2103) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.removeBlock(BlockManager.scala:2069) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.$anonfun$removeBroadcast$3(BlockManager.scala:2041) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.$anonfun$removeBroadcast$3$adapted(BlockManager.scala:2041) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.collection.Iterator.foreach(Iterator.scala:943) ~[scala-library-2.12.18.jar:?]
+	at scala.collection.Iterator.foreach$(Iterator.scala:943) ~[scala-library-2.12.18.jar:?]
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.storage.BlockManager.removeBroadcast(BlockManager.scala:2041) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManagerStorageEndpoint$$anonfun$receiveAndReply$1.$anonfun$applyOrElse$4(BlockManagerStorageEndpoint.scala:69) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.runtime.java8.JFunction0$mcI$sp.apply(JFunction0$mcI$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.storage.BlockManagerStorageEndpoint.$anonfun$doAsync$1(BlockManagerStorageEndpoint.scala:101) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:659) ~[scala-library-2.12.18.jar:?]
+	at scala.util.Success.$anonfun$map$1(Try.scala:255) ~[scala-library-2.12.18.jar:?]
+	at scala.util.Success.map(Try.scala:213) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.Future.$anonfun$map$1(Future.scala:292) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.impl.Promise.liftedTree1$1(Promise.scala:33) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.impl.Promise.$anonfun$transform$1(Promise.scala:33) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64) [scala-library-2.12.18.jar:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) [?:?]
+	at java.base/java.lang.Thread.run(Thread.java:829) [?:?]
+26/12/06 22:03:57 ERROR ContextCleaner: Error cleaning broadcast 130
+org.apache.spark.SparkException: Exception thrown in awaitResult: 
+	at org.apache.spark.util.SparkThreadUtils$.awaitResult(SparkThreadUtils.scala:56) ~[spark-common-utils_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.util.ThreadUtils$.awaitResult(ThreadUtils.scala:310) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.rpc.RpcTimeout.awaitResult(RpcTimeout.scala:75) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManagerMaster.removeBroadcast(BlockManagerMaster.scala:222) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.broadcast.TorrentBroadcast$.unpersist(TorrentBroadcast.scala:395) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.broadcast.TorrentBroadcastFactory.unbroadcast(TorrentBroadcastFactory.scala:49) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.broadcast.BroadcastManager.unbroadcast(BroadcastManager.scala:82) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.ContextCleaner.doCleanupBroadcast(ContextCleaner.scala:256) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.ContextCleaner.$anonfun$keepCleaning$3(ContextCleaner.scala:204) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.ContextCleaner.$anonfun$keepCleaning$3$adapted(ContextCleaner.scala:195) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.Option.foreach(Option.scala:407) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.ContextCleaner.$anonfun$keepCleaning$1(ContextCleaner.scala:195) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.util.Utils$.tryOrStopSparkContext(Utils.scala:1358) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.ContextCleaner.org$apache$spark$ContextCleaner$$keepCleaning(ContextCleaner.scala:189) [spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.ContextCleaner$$anon$1.run(ContextCleaner.scala:79) [spark-core_2.12-3.5.3.jar:3.5.3]
+Caused by: org.apache.spark.SparkException: Block broadcast_130 does not exist
+	at org.apache.spark.errors.SparkCoreErrors$.blockDoesNotExistError(SparkCoreErrors.scala:318) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockInfoManager.blockInfo(BlockInfoManager.scala:269) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockInfoManager.removeBlock(BlockInfoManager.scala:547) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.removeBlockInternal(BlockManager.scala:2103) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.removeBlock(BlockManager.scala:2069) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.$anonfun$removeBroadcast$3(BlockManager.scala:2041) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManager.$anonfun$removeBroadcast$3$adapted(BlockManager.scala:2041) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.collection.Iterator.foreach(Iterator.scala:943) ~[scala-library-2.12.18.jar:?]
+	at scala.collection.Iterator.foreach$(Iterator.scala:943) ~[scala-library-2.12.18.jar:?]
+	at scala.collection.AbstractIterator.foreach(Iterator.scala:1431) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.storage.BlockManager.removeBroadcast(BlockManager.scala:2041) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at org.apache.spark.storage.BlockManagerStorageEndpoint$$anonfun$receiveAndReply$1.$anonfun$applyOrElse$4(BlockManagerStorageEndpoint.scala:69) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.runtime.java8.JFunction0$mcI$sp.apply(JFunction0$mcI$sp.java:23) ~[scala-library-2.12.18.jar:?]
+	at org.apache.spark.storage.BlockManagerStorageEndpoint.$anonfun$doAsync$1(BlockManagerStorageEndpoint.scala:101) ~[spark-core_2.12-3.5.3.jar:3.5.3]
+	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:659) ~[scala-library-2.12.18.jar:?]
+	at scala.util.Success.$anonfun$map$1(Try.scala:255) ~[scala-library-2.12.18.jar:?]
+	at scala.util.Success.map(Try.scala:213) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.Future.$anonfun$map$1(Future.scala:292) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.impl.Promise.liftedTree1$1(Promise.scala:33) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.impl.Promise.$anonfun$transform$1(Promise.scala:33) ~[scala-library-2.12.18.jar:?]
+	at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64) ~[scala-library-2.12.18.jar:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:829) ~[?:?]
+[time] fit_gbt_10_trees: 51.5s
+[time] score_test_days: 69.1s
+SCALING {"data_frac": 0.25, "files": 175, "rows": 336418090, "failures": 576564, "train_rows": 5034702, "test_rows": 107765926, "executors": 3, "executor_cores": 2, "timings_s": {"scan_aggregate": 27.7, "build_training_sample": 63.9, "fit_gbt_10_trees": 51.5, "score_test_days": 69.1}, "total_s": 212.2, "shuffle_read_gb": 0.399, "shuffle_write_gb": 0.399, "input_gb": 105.299, "peak_executor_heap_gb": 2.554, "peak_executor_offheap_gb": 0.201, "executors_seen": 3}

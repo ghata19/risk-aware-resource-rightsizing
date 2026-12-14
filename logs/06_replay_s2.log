@@ -1,0 +1,36 @@
+26/12/06 19:07:54 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 19:07:54 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 19:07:54 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 19:07:54 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 19:07:55 INFO MetricsConfig: Loaded properties from hadoop-metrics2.properties
+26/12/06 19:07:55 INFO MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+26/12/06 19:07:55 INFO MetricsSystemImpl: google-hadoop-file-system metrics system started
+26/12/06 19:07:55 INFO DataprocSparkPlugin: Registered 202 driver metrics
+26/12/06 19:07:55 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8032
+26/12/06 19:07:55 INFO AHSProxy: Connecting to Application History server at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:10200
+26/12/06 19:07:56 INFO Configuration: resource-types.xml not found
+26/12/06 19:07:56 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/06 19:07:56 INFO YarnClientImpl: Submitted application application_1796583157374_0004
+26/12/06 19:07:57 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at bia678-spark-m.us-east4-c.c.bia678-project-514300.internal./10.150.0.4:8030
+26/12/06 19:07:59 INFO GhfsGlobalStorageStatistics: periodic connector metrics: {gcs_api_client_non_found_response_count=1, gcs_api_client_side_error_count=1, gcs_api_time=213, gcs_api_total_request_count=2, gcs_connector_time=312, gcs_list_file_request=1, gcs_list_file_request_duration=105, gcs_list_file_request_max=105, gcs_list_file_request_mean=105, gcs_list_file_request_min=105, gcs_metadata_request=1, gcs_metadata_request_duration=108, gcs_metadata_request_max=108, gcs_metadata_request_mean=108, gcs_metadata_request_min=108, gs_filesystem_create=3, gs_filesystem_initialize=2, op_get_file_status=1, op_get_file_status_duration=312, op_get_file_status_max=312, op_get_file_status_mean=312, op_get_file_status_min=312, uptimeSeconds=5} [CONTEXT ratelimit_period="5 MINUTES" ]
+26/12/06 19:07:59 INFO GoogleCloudStorageImpl: Ignoring exception of type GoogleJsonResponseException; verified object already exists with desired state.
+26/12/06 19:07:59 INFO GoogleHadoopOutputStream: hflush(): No-op due to rate limit (RateLimiter[stableRate=0.2qps]): readers will *not* yet see flushed data for gs://dataproc-temp-us-east4-231965772221-w2f0rugs/4e676ada-ece0-49b2-aed2-c4a9f16d325a/spark-job-history/application_1796583157374_0004.inprogress [CONTEXT ratelimit_period="1 MINUTES" ]
+26/12/06 19:08:24 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.spark.util.SizeEstimator$ (file:/usr/lib/spark/jars/spark-core_2.12-3.5.3.jar) to field java.nio.charset.Charset.name
+WARNING: Please consider reporting this to the maintainers of org.apache.spark.util.SizeEstimator$
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+[time] risk_threshold: 32.0s
+[time] replay_aggregate: 60.7s
+original {'core_hours': 98115.533, 'cpu_saving_pct': 0.0, 'core_hours_reclaimed': 0.0, 'cpu_short_pct': 50.115, 'cpu_newly_short_pct': 0.0, 'mem_unit_hours': 54981.993, 'mem_saving_pct': 0.0, 'mem_short_pct': 8.196, 'mem_newly_short_pct': 0.0, 'failed_runs_shrunk': 0}
+fixed_cut_10pct {'core_hours': 88303.98, 'cpu_saving_pct': 10.0, 'core_hours_reclaimed': 9811.553, 'cpu_short_pct': 61.85, 'cpu_newly_short_pct': 11.735, 'mem_unit_hours': 49483.793, 'mem_saving_pct': 10.0, 'mem_short_pct': 9.329, 'mem_newly_short_pct': 1.133, 'failed_runs_shrunk': 12563}
+fixed_cut_20pct {'core_hours': 78492.426, 'cpu_saving_pct': 20.0, 'core_hours_reclaimed': 19623.107, 'cpu_short_pct': 71.576, 'cpu_newly_short_pct': 21.461, 'mem_unit_hours': 43985.594, 'mem_saving_pct': 20.0, 'mem_short_pct': 10.601, 'mem_newly_short_pct': 2.405, 'failed_runs_shrunk': 12563}
+fixed_cut_30pct {'core_hours': 68680.873, 'cpu_saving_pct': 30.0, 'core_hours_reclaimed': 29434.66, 'cpu_short_pct': 80.144, 'cpu_newly_short_pct': 30.029, 'mem_unit_hours': 38487.395, 'mem_saving_pct': 30.0, 'mem_short_pct': 12.092, 'mem_newly_short_pct': 3.896, 'failed_runs_shrunk': 12563}
+model_q0.9_no_gate {'core_hours': 93972.292, 'cpu_saving_pct': 4.223, 'core_hours_reclaimed': 4143.241, 'cpu_short_pct': 50.2, 'cpu_newly_short_pct': 0.086, 'mem_unit_hours': 38349.531, 'mem_saving_pct': 30.251, 'mem_short_pct': 11.883, 'mem_newly_short_pct': 3.688, 'failed_runs_shrunk': 288}
+model_q0.9_risk_gated {'core_hours': 97413.779, 'cpu_saving_pct': 0.715, 'core_hours_reclaimed': 701.754, 'cpu_short_pct': 50.187, 'cpu_newly_short_pct': 0.072, 'mem_unit_hours': 43326.975, 'mem_saving_pct': 21.198, 'mem_short_pct': 11.569, 'mem_newly_short_pct': 3.373, 'failed_runs_shrunk': 24}
+model_q0.95_no_gate {'core_hours': 96055.016, 'cpu_saving_pct': 2.1, 'core_hours_reclaimed': 2060.517, 'cpu_short_pct': 50.12, 'cpu_newly_short_pct': 0.005, 'mem_unit_hours': 46426.364, 'mem_saving_pct': 15.561, 'mem_short_pct': 8.799, 'mem_newly_short_pct': 0.604, 'failed_runs_shrunk': 184}
+model_q0.95_risk_gated {'core_hours': 97820.126, 'cpu_saving_pct': 0.301, 'core_hours_reclaimed': 295.407, 'cpu_short_pct': 50.117, 'cpu_newly_short_pct': 0.003, 'mem_unit_hours': 49515.306, 'mem_saving_pct': 9.943, 'mem_short_pct': 8.692, 'mem_newly_short_pct': 0.496, 'failed_runs_shrunk': 10}
+model_q0.99_no_gate {'core_hours': 98095.164, 'cpu_saving_pct': 0.021, 'core_hours_reclaimed': 20.369, 'cpu_short_pct': 50.115, 'cpu_newly_short_pct': 0.0, 'mem_unit_hours': 53781.692, 'mem_saving_pct': 2.183, 'mem_short_pct': 8.221, 'mem_newly_short_pct': 0.026, 'failed_runs_shrunk': 0}
+model_q0.99_risk_gated {'core_hours': 98115.265, 'cpu_saving_pct': 0.0, 'core_hours_reclaimed': 0.268, 'cpu_short_pct': 50.115, 'cpu_newly_short_pct': 0.0, 'mem_unit_hours': 54238.669, 'mem_saving_pct': 1.352, 'mem_short_pct': 8.203, 'mem_newly_short_pct': 0.007, 'failed_runs_shrunk': 0}
+wrote /root/phase2/out_s2/replay_metrics.json

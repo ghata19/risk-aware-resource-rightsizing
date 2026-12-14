@@ -1,0 +1,15 @@
+ok   01_feature_engineering
+ok   02_stage1_failure_classifier
+ok   03_stage2_peak_usage_regression
+ok   04_rightsizing_replay
+ok   05_scaling_tests
+total 34168
+drwxr-xr-x 2 root root    4096 Dec  6 21:27 .
+drwxr-xr-x 6 root root    4096 Dec  6 21:27 ..
+-rw-r--r-- 1 root root 7215806 Dec  6 21:27 01_feature_engineering.ipynb
+-rw-r--r-- 1 root root 8842148 Dec  6 21:27 02_stage1_failure_classifier.ipynb
+-rw-r--r-- 1 root root 5791932 Dec  6 21:27 03_stage2_peak_usage_regression.ipynb
+-rw-r--r-- 1 root root 5866429 Dec  6 21:27 04_rightsizing_replay.ipynb
+-rw-r--r-- 1 root root 7250149 Dec  6 21:27 05_scaling_tests.ipynb
+51960 bash run_scaling.sh
+SCALING {"data_frac": 0.25, "files": 175, "rows": 336418090, "failures": 576564, "train_rows": 5034702, "test_rows": 107765926, "executors": 4, "executor_cores": 2, "timings_s": {"scan_aggregate": 26.4, "build_training_sample": 49.3, "fit_gbt_10_trees": 49.1, "score_test_days": 62.5}, "total_s": 187.3, "shuffle_read_gb": 0.398, "shuffle_write_gb": 0.398, "input_gb": 105.301, "peak_executor_heap_gb
