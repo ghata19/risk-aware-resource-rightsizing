@@ -1,0 +1,12 @@
+# BIA 678 Team E - Python dependencies
+# Spark jobs run on Dataproc (Spark 3.5); the demo app needs PySpark plus Java 17 or 21.
+pyspark==3.5.3
+numpy
+pandas
+scikit-learn
+streamlit
+# only for rebuilding the notebooks (make_notebooks.py)
+matplotlib
+nbformat
+nbconvert
+ipython
